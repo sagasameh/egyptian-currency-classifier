@@ -54,7 +54,7 @@ python app.py          # local Gradio demo
 
 ## Provenance and known limits
 
-The results table comes from the original Colab training run on a T4 GPU, kept in `original_colab_run.ipynb`. `train.py` is the same pipeline cleaned up for reuse; it drops the horizontal flip the original used, because a mirrored banknote is not a photo anyone takes.
+The results table comes from the original Colab training run on a T4 GPU, kept in `original_colab_run.ipynb`. The notebook's image outputs were removed to keep the file small; its printed results are intact. `train.py` is the same pipeline cleaned up for reuse; it drops the horizontal flip the original used, because a mirrored banknote is not a photo anyone takes.
 
 Limits worth stating plainly: one split, no cross-validation, no transfer-learning baseline to show what a pretrained backbone would add, and the test images come from the same source as training, so a phone photo in poor light will do worse than 87%.
 
